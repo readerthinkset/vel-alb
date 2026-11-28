@@ -26718,7 +26718,28 @@
       "transliteration": "Sa mire qe te shoh perseri sot.",
       "category": "Greetings",
       "generated_at": "2026-11-28T11:19:00.291193"
+    },
+    {
+      "english": "I’m confident, one conversation at a time.",
+      "albanian": "Jam më i",
+      "transliteration": "Jam më i sigurt, një bisedë nga një.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:00:58.973897"
+    },
+    {
+      "english": "I pause, breathe, and keep going.",
+      "albanian": "Ndalo pak, marr frymë, dhe vazhdo.",
+      "transliteration": "N-dalo pak, mar fryme, dhe vazhdo.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:00:58.973915"
+    },
+    {
+      "english": "My questions help me learn faster.",
+      "albanian": "Pyetjet e mia më ndihmojnë të mësoj më shpejt.",
+      "transliteration": "Pyetjet e mia më ndihmojnë të mësoj më shpejt.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T18:00:58.973917"
     }
   ],
-  "last_updated": "2026-11-28T11:19:00.291195"
+  "last_updated": "2026-11-28T18:00:58.973919"
 }
