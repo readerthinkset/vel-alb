@@ -26760,7 +26760,28 @@
       "transliteration": "Bëj pak shëtitje pas vakteve.",
       "category": "Health",
       "generated_at": "2026-11-29T02:45:56.668358"
+    },
+    {
+      "english": "You’re getting the hang of it.",
+      "albanian": "Po e kupton si funksionon.",
+      "transliteration": "Po e kupton si funksionon.",
+      "category": "Success",
+      "generated_at": "2026-11-29T11:27:00.172370"
+    },
+    {
+      "english": "Don’t worry, you can try again.",
+      "albanian": "Mos u brengos, provo prapë.",
+      "transliteration": "Mos u brengos, provo prapë.",
+      "category": "Success",
+      "generated_at": "2026-11-29T11:27:00.172382"
+    },
+    {
+      "english": "Slow down, it will sound right.",
+      "albanian": "Ngadalëso, do tingëllojë bukur.",
+      "transliteration": "Ngadalëso, do tingëllojë bukur.",
+      "category": "Success",
+      "generated_at": "2026-11-29T11:27:00.172384"
     }
   ],
-  "last_updated": "2026-11-29T02:45:56.668360"
+  "last_updated": "2026-11-29T11:27:00.172386"
 }
