@@ -26781,7 +26781,28 @@
       "transliteration": "Ngadalëso, do tingëllojë bukur.",
       "category": "Success",
       "generated_at": "2026-11-29T11:27:00.172384"
+    },
+    {
+      "english": "Can I try this bread, please?",
+      "albanian": "A mund ta provoj këtë bukë, lutem?",
+      "transliteration": "A mund ta provoj kete buke, lutem?",
+      "category": "Food",
+      "generated_at": "2026-11-29T18:35:54.766578"
+    },
+    {
+      "english": "Your pasta smells amazing, honestly.",
+      "albanian": "Makaronat tuaja, kanë erë të mrekullueshme.",
+      "transliteration": "Makaront tuaja, kane ere te mrekullueshme.",
+      "category": "Food",
+      "generated_at": "2026-11-29T18:35:54.766609"
+    },
+    {
+      "english": "I want it extra spicy today.",
+      "albanian": "E dua sot, shumë pikante.",
+      "transliteration": "E dua sot, shume pikante.",
+      "category": "Food",
+      "generated_at": "2026-11-29T18:35:54.766612"
     }
   ],
-  "last_updated": "2026-11-29T11:27:00.172386"
+  "last_updated": "2026-11-29T18:35:54.766619"
 }
