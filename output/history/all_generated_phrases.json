@@ -26739,7 +26739,28 @@
       "transliteration": "Pyetjet e mia më ndihmojnë të mësoj më shpejt.",
       "category": "Confidence",
       "generated_at": "2026-11-28T18:00:58.973917"
+    },
+    {
+      "english": "Wash your hands, then dry well.",
+      "albanian": "Laji duart, pastaj thaje mirë.",
+      "transliteration": "La-i duart, pastaj thaje mirё.",
+      "category": "Health",
+      "generated_at": "2026-11-29T02:45:56.668344"
+    },
+    {
+      "english": "Drink water, take it easy today.",
+      "albanian": "Pi ujë, merre me qetësi sot.",
+      "transliteration": "Pi ujё, merre me qetёsi sot.",
+      "category": "Health",
+      "generated_at": "2026-11-29T02:45:56.668357"
+    },
+    {
+      "english": "Take a short walk after meals.",
+      "albanian": "Bëj pak shëtitje pas vakteve.",
+      "transliteration": "Bëj pak shëtitje pas vakteve.",
+      "category": "Health",
+      "generated_at": "2026-11-29T02:45:56.668358"
     }
   ],
-  "last_updated": "2026-11-28T18:00:58.973919"
+  "last_updated": "2026-11-29T02:45:56.668360"
 }
