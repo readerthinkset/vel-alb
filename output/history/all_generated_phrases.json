@@ -26886,7 +26886,28 @@
       "transliteration": "Njih buxhetin, para se te blesh",
       "category": "Finance",
       "generated_at": "2026-12-01T20:22:02.487068"
+    },
+    {
+      "english": "I want to practice Albanian today.",
+      "albanian": "Dua të flas shqip sot.",
+      "transliteration": "Dua tё flas ship sot.",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T07:40:18.413456"
+    },
+    {
+      "english": "Can you help me with this word?",
+      "albanian": "Mund të ma shpjegosh këtë fjalë?",
+      "transliteration": "Mund tё ma shpjegosh kete fjale?",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T07:40:18.413467"
+    },
+    {
+      "english": "Please repeat, I didn’t catch it.",
+      "albanian": "Të lutem, përsërite, s’e mora dot.",
+      "transliteration": "Tё lutem, pёrshire, se mora dot.",
+      "category": "Purpose",
+      "generated_at": "2026-12-02T07:40:18.413468"
     }
   ],
-  "last_updated": "2026-12-01T20:22:02.487070"
+  "last_updated": "2026-12-02T07:40:18.413469"
 }
