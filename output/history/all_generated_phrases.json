@@ -26970,7 +26970,28 @@
       "transliteration": "Merrë me qetësi, mos u nxito.",
       "category": "Patience",
       "generated_at": "2026-12-03T12:24:11.775389"
+    },
+    {
+      "english": "It’s pouring right now, no doubt.",
+      "albanian": "Po bie shumë tani, pa dyshim.",
+      "transliteration": "Po bie shume tani, pa dyshim.",
+      "category": "Weather",
+      "generated_at": "2026-12-03T21:18:51.312850"
+    },
+    {
+      "english": "The rain eases, I can walk.",
+      "albanian": "Po dobësohet shiu, mund të ec.",
+      "transliteration": "Po dobesohet shiu, mund te ec.",
+      "category": "Weather",
+      "generated_at": "2026-12-03T21:18:51.312864"
+    },
+    {
+      "english": "The storm is coming, listen closely.",
+      "albanian": "Po vjen stuhia, dëgjo me kujdes.",
+      "transliteration": "Po vjen stuhia, degjo me kujdes.",
+      "category": "Weather",
+      "generated_at": "2026-12-03T21:18:51.312865"
     }
   ],
-  "last_updated": "2026-12-03T12:24:11.775390"
+  "last_updated": "2026-12-03T21:18:51.312867"
 }
