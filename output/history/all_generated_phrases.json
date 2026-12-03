@@ -26928,7 +26928,28 @@
       "transliteration": "Mendimet e mia janë më të lehta, sot.",
       "category": "Joy",
       "generated_at": "2026-12-02T17:09:47.331007"
+    },
+    {
+      "english": "My phone is running out of battery.",
+      "albanian": "Telefoni më po mbaron bateria.",
+      "transliteration": "Te-le-fo-ni më po ma-ron ba-te-ria.",
+      "category": "Technology",
+      "generated_at": "2026-12-03T01:32:57.180427"
+    },
+    {
+      "english": "The video buffers, please wait a moment.",
+      "albanian": "Videoja po ngarkohet, prit pak.",
+      "transliteration": "Vi-de-o-ja po ngar-ko-het, prit pak.",
+      "category": "Technology",
+      "generated_at": "2026-12-03T01:32:57.180438"
+    },
+    {
+      "english": "Can you share your Wi‑Fi password?",
+      "albanian": "Më ndan kodin e Wi‑Fi-së, të lutem?",
+      "transliteration": "Më ndan ko-din e Wi-Fi-se, të lu-te-m.",
+      "category": "Technology",
+      "generated_at": "2026-12-03T01:32:57.180440"
     }
   ],
-  "last_updated": "2026-12-02T17:09:47.331009"
+  "last_updated": "2026-12-03T01:32:57.180442"
 }
