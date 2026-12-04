@@ -27033,7 +27033,28 @@
       "transliteration": "Le të shijojmë perëndimin bashkë, të lutem.",
       "category": "Culture",
       "generated_at": "2026-12-04T10:54:00.606248"
+    },
+    {
+      "english": "I love this coat, it fits well.",
+      "albanian": "E dua këtë pallto, më rri mirë.",
+      "transliteration": "E dua kete pallto, me rri mire.",
+      "category": "Clothes",
+      "generated_at": "2026-12-04T18:52:06.134840"
+    },
+    {
+      "english": "Her boots are comfortable for walking.",
+      "albanian": "Çizmet e saj janë të rehatshme për ecje.",
+      "transliteration": "Çizmet e saj jane te rehatshme per ecje.",
+      "category": "Clothes",
+      "generated_at": "2026-12-04T18:52:06.134855"
+    },
+    {
+      "english": "This T-shirt feels soft and light.",
+      "albanian": "Kjo bluzë mëndafsh është e butë dhe e lehtë.",
+      "transliteration": "Kjo bluza mendafsh eshte e bute dhe e lehte.",
+      "category": "Clothes",
+      "generated_at": "2026-12-04T18:52:06.134856"
     }
   ],
-  "last_updated": "2026-12-04T10:54:00.606250"
+  "last_updated": "2026-12-04T18:52:06.134858"
 }
