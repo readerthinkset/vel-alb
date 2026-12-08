@@ -27264,7 +27264,28 @@
       "transliteration": "Po kërkoj një farmaci tani.",
       "category": "Travel",
       "generated_at": "2026-12-08T07:22:48.074079"
+    },
+    {
+      "english": "I count one, then I start.",
+      "albanian": "Numëroj një, pastaj filloj.",
+      "transliteration": "Nu-mej-oj nje, pastaj fi-llo-j.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T13:54:59.589788"
+    },
+    {
+      "english": "Pick two options, just choose quickly.",
+      "albanian": "Zgjidh dy opsione, vetëm shpejt.",
+      "transliteration": "Zgjidh dy op-sio-ne, ve-tem shp-ejt.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T13:54:59.589804"
+    },
+    {
+      "english": "Meet me at three, okay?",
+      "albanian": "Më takoni në tre, dakord?",
+      "transliteration": "Me tak-o-ni ne tre, da-kord?",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T13:54:59.589806"
     }
   ],
-  "last_updated": "2026-12-08T07:22:48.074081"
+  "last_updated": "2026-12-08T13:54:59.589807"
 }
