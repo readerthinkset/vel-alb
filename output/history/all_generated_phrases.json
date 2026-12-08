@@ -27285,7 +27285,28 @@
       "transliteration": "Me tak-o-ni ne tre, da-kord?",
       "category": "Numbers",
       "generated_at": "2026-12-08T13:54:59.589806"
+    },
+    {
+      "english": "My grandparents visit, and we chat.",
+      "albanian": "Gjyshërit vijnë, dhe bisedojmë bashkë.",
+      "transliteration": "Gjysherit vijnë, dhe bisedojmë bashkë.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-08T21:50:11.465425"
+    },
+    {
+      "english": "Your brother helps me, when I’m stuck.",
+      "albanian": "Vëllai yt më ndihmon, kur ngelem.",
+      "transliteration": "Vëllai yt më ndihmon, kur ngelem.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-08T21:50:11.465440"
+    },
+    {
+      "english": "Her sister cooks lunch, every weekend.",
+      "albanian": "Motra e saj gatuan drekë, çdo fundjavë.",
+      "transliteration": "Motra e saj gatuan drekë, çdo fundjavë.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-08T21:50:11.465442"
     }
   ],
-  "last_updated": "2026-12-08T13:54:59.589807"
+  "last_updated": "2026-12-08T21:50:11.465444"
 }
