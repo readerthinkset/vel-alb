@@ -27243,7 +27243,28 @@
       "transliteration": "Më bën të qesh, edhe sot.",
       "category": "Relationships",
       "generated_at": "2026-12-07T23:41:18.781328"
+    },
+    {
+      "english": "Where is the bus to town?",
+      "albanian": "Ku është autobusi për në qendër?",
+      "transliteration": "Ku është autobusi për në qendër?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T07:22:48.074058"
+    },
+    {
+      "english": "Is there a supermarket near here?",
+      "albanian": "Ka supermarket afër këtu?",
+      "transliteration": "Ka supermarket afër këtu?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T07:22:48.074075"
+    },
+    {
+      "english": "I’m looking for a pharmacy right now.",
+      "albanian": "Po kërkoj një farmaci tani.",
+      "transliteration": "Po kërkoj një farmaci tani.",
+      "category": "Travel",
+      "generated_at": "2026-12-08T07:22:48.074079"
     }
   ],
-  "last_updated": "2026-12-07T23:41:18.781330"
+  "last_updated": "2026-12-08T07:22:48.074081"
 }
