@@ -27327,7 +27327,28 @@
       "transliteration": "Nje mjellme rreshqet qetesisht mbi uje.",
       "category": "Animals",
       "generated_at": "2026-12-09T06:18:45.829330"
+    },
+    {
+      "english": "Right now, let's continue when you're ready.",
+      "albanian": "Tani, le të vazhdojmë kur të jesh gati.",
+      "transliteration": "Ta-ni, le të vazh-do-më kur të jesh ga-ti.",
+      "category": "Time",
+      "generated_at": "2026-12-09T15:55:00.838156"
+    },
+    {
+      "english": "In a minute, I'll be at the door.",
+      "albanian": "Pas një minute, jam te dera.",
+      "transliteration": "Pas një mi-nu-te, jam te de-ra.",
+      "category": "Time",
+      "generated_at": "2026-12-09T15:55:00.838172"
+    },
+    {
+      "english": "We’ll leave after the kids finish.",
+      "albanian": "Do të nisemi pasi fëmijët të mbarojnë.",
+      "transliteration": "Do të ni-se-mi pa-si fë-mi-jët të ma-bro-jnë.",
+      "category": "Time",
+      "generated_at": "2026-12-09T15:55:00.838174"
     }
   ],
-  "last_updated": "2026-12-09T06:18:45.829332"
+  "last_updated": "2026-12-09T15:55:00.838177"
 }
