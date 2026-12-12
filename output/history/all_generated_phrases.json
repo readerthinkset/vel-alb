@@ -27516,7 +27516,28 @@
       "transliteration": "Kontrollo gjendjen, para se të shpenzosh.",
       "category": "Finance",
       "generated_at": "2026-12-12T11:39:41.167374"
+    },
+    {
+      "english": "Hi, what’s the weather like today?",
+      "albanian": "Përshëndetje, si është moti sot?",
+      "transliteration": "Përshëndetje, si është moti sot?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T17:41:34.902791"
+    },
+    {
+      "english": "I’m meeting my friend near the station.",
+      "albanian": "Po takohem me mikun te stacioni.",
+      "transliteration": "Po takohem me mikun te stacioni.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T17:41:34.902807"
+    },
+    {
+      "english": "Could you repeat that, please, slowly?",
+      "albanian": "Mund ta përsërisni, ju lutem, ngadalë?",
+      "transliteration": "Mund ta përsërisni, ju lutem, ngadalë?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T17:41:34.902809"
     }
   ],
-  "last_updated": "2026-12-12T11:39:41.167376"
+  "last_updated": "2026-12-12T17:41:34.902811"
 }
