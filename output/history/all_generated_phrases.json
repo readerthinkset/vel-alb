@@ -27495,7 +27495,28 @@
       "transliteration": "Per-shen-de-te! Shpre-soj qe di-ta jo-te po shkon mirë",
       "category": "Greetings",
       "generated_at": "2026-12-12T03:06:23.904716"
+    },
+    {
+      "english": "Set money aside, before you buy anything.",
+      "albanian": "Vër mënjanë para, para çdo blerjeje.",
+      "transliteration": "Ver majanë para, para çdo blerjeje.",
+      "category": "Finance",
+      "generated_at": "2026-12-12T11:39:41.167360"
+    },
+    {
+      "english": "Pay bills early, and avoid late fees.",
+      "albanian": "Paguaj faturat herët, dhe shmang gjobat.",
+      "transliteration": "Pagua j faturat herët, dhe shmang gjobat.",
+      "category": "Finance",
+      "generated_at": "2026-12-12T11:39:41.167373"
+    },
+    {
+      "english": "Check your balance, before you spend.",
+      "albanian": "Kontrollo gjendjen, para se të shpenzosh.",
+      "transliteration": "Kontrollo gjendjen, para se të shpenzosh.",
+      "category": "Finance",
+      "generated_at": "2026-12-12T11:39:41.167374"
     }
   ],
-  "last_updated": "2026-12-12T03:06:23.904718"
+  "last_updated": "2026-12-12T11:39:41.167376"
 }
