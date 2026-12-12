@@ -27474,7 +27474,28 @@
       "transliteration": "Mos u tremb nga gabimet, vazhdo.",
       "category": "Inspiration",
       "generated_at": "2026-12-11T18:59:45.100420"
+    },
+    {
+      "english": "Hello, I’m happy to see you.",
+      "albanian": "Përshëndetje, gëzohem që të shoh.",
+      "transliteration": "Per-shen-de-te, gez-o-hem qe te shoh",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T03:06:23.904698"
+    },
+    {
+      "english": "Welcome back, you’re looking great today.",
+      "albanian": "Mirë se erdhe përsëri, dukesh shumë mirë.",
+      "transliteration": "Mirë se er-dhe përsëri, dukesh shumë mirë",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T03:06:23.904714"
+    },
+    {
+      "english": "Hi! I hope your day is going well.",
+      "albanian": "Përshëndetje! Shpresoj që dita jote po shkon mirë.",
+      "transliteration": "Per-shen-de-te! Shpre-soj qe di-ta jo-te po shkon mirë",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T03:06:23.904716"
     }
   ],
-  "last_updated": "2026-12-11T18:59:45.100422"
+  "last_updated": "2026-12-12T03:06:23.904718"
 }
