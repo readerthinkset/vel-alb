@@ -27642,7 +27642,28 @@
       "transliteration": "N-die-je to-kën nën këmbë, mbaj e-ku-ilbri-n.",
       "category": "Balance",
       "generated_at": "2026-12-14T09:48:00.607988"
+    },
+    {
+      "english": "I’m craving something warm, today.",
+      "albanian": "Më merr malli për diçka të ngrohtë.",
+      "transliteration": "Me mer malli per dicka te ngrohte.",
+      "category": "Food",
+      "generated_at": "2026-12-14T18:26:07.806048"
+    },
+    {
+      "english": "Could I have it without garlic?",
+      "albanian": "A mund ta bëni pa hudhër?",
+      "transliteration": "A mund ta beni pa hudher?",
+      "category": "Food",
+      "generated_at": "2026-12-14T18:26:07.806063"
+    },
+    {
+      "english": "This risotto tastes really buttery.",
+      "albanian": "Ky rizoto shijon vërtet si gjalpë.",
+      "transliteration": "Ky rizoto shijon vertet si gjalpe.",
+      "category": "Food",
+      "generated_at": "2026-12-14T18:26:07.806064"
     }
   ],
-  "last_updated": "2026-12-14T09:48:00.607989"
+  "last_updated": "2026-12-14T18:26:07.806066"
 }
