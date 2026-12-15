@@ -27663,7 +27663,28 @@
       "transliteration": "Ky rizoto shijon vertet si gjalpe.",
       "category": "Food",
       "generated_at": "2026-12-14T18:26:07.806064"
+    },
+    {
+      "english": "Play it again, a bit louder.",
+      "albanian": "Luaje përsëri, pak më fort.",
+      "transliteration": "Luaje perseri, pak me fort",
+      "category": "Music",
+      "generated_at": "2026-12-15T07:26:46.330364"
+    },
+    {
+      "english": "Stop the song, I need silence.",
+      "albanian": "Ndale këngën, më duhet qetësi.",
+      "transliteration": "Ndale kengen, me duhet qetesi",
+      "category": "Music",
+      "generated_at": "2026-12-15T07:26:46.330382"
+    },
+    {
+      "english": "That chorus is stuck in my head.",
+      "albanian": "Ajo refren më ka mbetur në kokë.",
+      "transliteration": "Ajo refren me ka mbetur ne koke",
+      "category": "Music",
+      "generated_at": "2026-12-15T07:26:46.330383"
     }
   ],
-  "last_updated": "2026-12-14T18:26:07.806066"
+  "last_updated": "2026-12-15T07:26:46.330385"
 }
