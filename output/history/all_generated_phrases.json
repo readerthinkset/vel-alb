@@ -27684,7 +27684,28 @@
       "transliteration": "Ajo refren me ka mbetur ne koke",
       "category": "Music",
       "generated_at": "2026-12-15T07:26:46.330383"
+    },
+    {
+      "english": "Do you have a kids’ menu?",
+      "albanian": "Keni menu për fëmijë?",
+      "transliteration": "Ke-ni me-nu për fe-mijë?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-15T15:53:57.882963"
+    },
+    {
+      "english": "Is there a vegan option available?",
+      "albanian": "A ka opsion vegan këtu?",
+      "transliteration": "A ka op-si-on ve-gan kë-tu?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-15T15:53:57.882978"
+    },
+    {
+      "english": "Can I see the wine list, please?",
+      "albanian": "Mund të shoh listën e verërave?",
+      "transliteration": "Mund të shoh lis-tën e ve-rë-ra-ve?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-15T15:53:57.882979"
     }
   ],
-  "last_updated": "2026-12-15T07:26:46.330385"
+  "last_updated": "2026-12-15T15:53:57.882980"
 }
