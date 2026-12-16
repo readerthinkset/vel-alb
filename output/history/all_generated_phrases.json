@@ -27768,7 +27768,28 @@
       "transliteration": "Bëj atë që të duket e drejtë.",
       "category": "Positive Life",
       "generated_at": "2026-12-16T09:41:25.618124"
+    },
+    {
+      "english": "I need the app permission enabled.",
+      "albanian": "Më duhet të aktivizoj lejet e aplikacionit.",
+      "transliteration": "Me duhet të aktivizoj lejet e aplikacionit.",
+      "category": "Technology",
+      "generated_at": "2026-12-16T13:56:57.608467"
+    },
+    {
+      "english": "Turn on location, so it works.",
+      "albanian": "Ndeze vendndodhjen, që të funksionojë.",
+      "transliteration": "Ndeze vendndodhjen, që të funksionojë.",
+      "category": "Technology",
+      "generated_at": "2026-12-16T13:56:57.608481"
+    },
+    {
+      "english": "My Bluetooth can’t find that device.",
+      "albanian": "Bluetooth-i im nuk e gjen atë pajisje.",
+      "transliteration": "Bluetooth-i im nuk e gjen atë pajisje.",
+      "category": "Technology",
+      "generated_at": "2026-12-16T13:56:57.608482"
     }
   ],
-  "last_updated": "2026-12-16T09:41:25.618126"
+  "last_updated": "2026-12-16T13:56:57.608484"
 }
