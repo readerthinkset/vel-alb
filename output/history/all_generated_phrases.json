@@ -27831,7 +27831,28 @@
       "transliteration": "Une kujdesem per ty cdo dite",
       "category": "Relationships",
       "generated_at": "2026-12-17T02:00:42.715864"
+    },
+    {
+      "english": "How do you say this in Albanian?",
+      "albanian": "Si e thua këtë në shqip?",
+      "transliteration": "Si e thua kete ne shqip?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-17T09:13:22.124781"
+    },
+    {
+      "english": "I’m learning Albanian, step by step.",
+      "albanian": "Po mësoj shqip, hap pas hapi.",
+      "transliteration": "Po mesoj shqip, hap pas hapi.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-17T09:13:22.124797"
+    },
+    {
+      "english": "Sorry, I didn’t catch that.",
+      "albanian": "Më fal, s’e mora vesh.",
+      "transliteration": "Me fal, se mora vesh.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-17T09:13:22.124799"
     }
   ],
-  "last_updated": "2026-12-17T02:00:42.715865"
+  "last_updated": "2026-12-17T09:13:22.124801"
 }
