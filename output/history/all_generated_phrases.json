@@ -27957,7 +27957,28 @@
       "transliteration": "Shijo stinen, merre me ngadale.",
       "category": "Holidays",
       "generated_at": "2026-12-19T00:59:15.461455"
+    },
+    {
+      "english": "Welcome to my town, come in.",
+      "albanian": "Mirë se vini në qytetin tim, ejani.",
+      "transliteration": "Mirë se vini në qytetin tim, ejani.",
+      "category": "Culture",
+      "generated_at": "2026-12-19T08:53:05.980989"
+    },
+    {
+      "english": "Do you know where the festival is?",
+      "albanian": "A e di ku mbahet festivali?",
+      "transliteration": "A e di ku mbahet festivali?",
+      "category": "Culture",
+      "generated_at": "2026-12-19T08:53:05.981005"
+    },
+    {
+      "english": "Tonight, we dance after dinner.",
+      "albanian": "Sonte vallëzojmë pas darkës.",
+      "transliteration": "Sonte vallëzojmë pas darkës.",
+      "category": "Culture",
+      "generated_at": "2026-12-19T08:53:05.981007"
     }
   ],
-  "last_updated": "2026-12-19T00:59:15.461457"
+  "last_updated": "2026-12-19T08:53:05.981008"
 }
