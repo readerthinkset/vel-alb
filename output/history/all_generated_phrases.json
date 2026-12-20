@@ -27999,7 +27999,28 @@
       "transliteration": "Mami yt gjithmonë e mban mend ditëlindjen time.",
       "category": "Family Terms",
       "generated_at": "2026-12-19T15:24:59.252436"
+    },
+    {
+      "english": "What time does the ferry leave?",
+      "albanian": "Në ç’ora niset trageti?",
+      "transliteration": "Ne' ch'ora niset trageti?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T00:19:11.171336"
+    },
+    {
+      "english": "I’d like two tickets, please.",
+      "albanian": "Më duhen dy bileta, ju lutem.",
+      "transliteration": "Me duhen dy bileta, ju lutem.",
+      "category": "Travel",
+      "generated_at": "2026-12-20T00:19:11.171356"
+    },
+    {
+      "english": "Do you have vegetarian options today?",
+      "albanian": "A keni ushqim vegjetarian sot?",
+      "transliteration": "A keni ushqim vegjetarian sot?",
+      "category": "Travel",
+      "generated_at": "2026-12-20T00:19:11.171358"
     }
   ],
-  "last_updated": "2026-12-19T15:24:59.252438"
+  "last_updated": "2026-12-20T00:19:11.171360"
 }
