@@ -28041,7 +28041,28 @@
       "transliteration": "Thuaj ate qe ka rendesi, pastaj le.",
       "category": "Courage",
       "generated_at": "2026-12-20T08:59:02.624967"
+    },
+    {
+      "english": "What time is it right now?",
+      "albanian": "Sa është ora tani?",
+      "transliteration": "Sa është ora tani?",
+      "category": "Time",
+      "generated_at": "2026-12-20T15:36:47.591720"
+    },
+    {
+      "english": "I'll be there in five minutes.",
+      "albanian": "Do të jem atje për pesë minuta.",
+      "transliteration": "Do të jem atje për pesë minuta.",
+      "category": "Time",
+      "generated_at": "2026-12-20T15:36:47.591739"
+    },
+    {
+      "english": "We need to leave before noon.",
+      "albanian": "Duhet të nisim para mesditës.",
+      "transliteration": "Duhet të nisim para mesditës.",
+      "category": "Time",
+      "generated_at": "2026-12-20T15:36:47.591742"
     }
   ],
-  "last_updated": "2026-12-20T08:59:02.624968"
+  "last_updated": "2026-12-20T15:36:47.591744"
 }
