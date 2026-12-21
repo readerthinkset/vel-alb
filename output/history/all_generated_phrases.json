@@ -28083,7 +28083,28 @@
       "transliteration": "Shumë mirë, e the sakte fjaliin.",
       "category": "Education",
       "generated_at": "2026-12-21T00:52:34.338812"
+    },
+    {
+      "english": "I have four coins in my pocket.",
+      "albanian": "Kam katër monedha në xhep.",
+      "transliteration": "Kam katër monedha në xhep.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T10:01:38.501422"
+    },
+    {
+      "english": "She has five books on her desk.",
+      "albanian": "Ajo ka pesë libra në tavolinë.",
+      "transliteration": "Ajo ka pesë libra në tavolinë.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T10:01:38.501433"
+    },
+    {
+      "english": "We need six chairs for everyone.",
+      "albanian": "Na duhen gjashtë karrige për të gjithë.",
+      "transliteration": "Na duhen gjashtë karrige për të gjithë.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T10:01:38.501435"
     }
   ],
-  "last_updated": "2026-12-21T00:52:34.338814"
+  "last_updated": "2026-12-21T10:01:38.501437"
 }
