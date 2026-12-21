@@ -28104,7 +28104,28 @@
       "transliteration": "Na duhen gjashtë karrige për të gjithë.",
       "category": "Numbers",
       "generated_at": "2026-12-21T10:01:38.501435"
+    },
+    {
+      "english": "A bat flutters through the dark cave.",
+      "albanian": "Një lakuriq nate fluturon në shpellë të errët.",
+      "transliteration": "Nje la-kur-qi nat fluturon ne shpel-e te erret.",
+      "category": "Animals",
+      "generated_at": "2026-12-21T19:43:09.328057"
+    },
+    {
+      "english": "The owl watches quietly from the branch.",
+      "albanian": "Një buf vështron i qetë nga dega.",
+      "transliteration": "Nje buf veshtron i qete nga de-ga.",
+      "category": "Animals",
+      "generated_at": "2026-12-21T19:43:09.328072"
+    },
+    {
+      "english": "A fox stops, then looks around.",
+      "albanian": "Një dhelpër ndalet, pastaj shikon përreth.",
+      "transliteration": "Nje dhelpër ndalet, pastaj shikon perreth.",
+      "category": "Animals",
+      "generated_at": "2026-12-21T19:43:09.328074"
     }
   ],
-  "last_updated": "2026-12-21T10:01:38.501437"
+  "last_updated": "2026-12-21T19:43:09.328075"
 }
