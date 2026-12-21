@@ -28062,7 +28062,28 @@
       "transliteration": "Duhet të nisim para mesditës.",
       "category": "Time",
       "generated_at": "2026-12-20T15:36:47.591742"
+    },
+    {
+      "english": "Welcome to Albanian class, today.",
+      "albanian": "Mirë se vini në mësimin e shqipes, sot.",
+      "transliteration": "Miir se vini ne mesimin e shqipes, sot.",
+      "category": "Education",
+      "generated_at": "2026-12-21T00:52:34.338798"
+    },
+    {
+      "english": "Repeat after me, then keep going.",
+      "albanian": "Përsërite pas meje, pastaj vazhdo.",
+      "transliteration": "Perserite pas meje, pastaj vazhdo.",
+      "category": "Education",
+      "generated_at": "2026-12-21T00:52:34.338811"
+    },
+    {
+      "english": "Great, you got that sentence right.",
+      "albanian": "Shumë mirë, e the saktë fjalinë.",
+      "transliteration": "Shumë mirë, e the sakte fjaliin.",
+      "category": "Education",
+      "generated_at": "2026-12-21T00:52:34.338812"
     }
   ],
-  "last_updated": "2026-12-20T15:36:47.591744"
+  "last_updated": "2026-12-21T00:52:34.338814"
 }
