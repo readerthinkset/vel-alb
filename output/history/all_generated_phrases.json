@@ -28146,7 +28146,28 @@
       "transliteration": "Mbaj koken lart, qendroi/e qete",
       "category": "Strength",
       "generated_at": "2026-12-22T02:58:25.812590"
+    },
+    {
+      "english": "Hi! Wishing you a great day.",
+      "albanian": "Hej! Të uroj një ditë të mrekullueshme.",
+      "transliteration": "Heeej! Te uroj nje dite te mrekullueshme.",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T09:48:31.692345"
+    },
+    {
+      "english": "Hello, hope today treats you kindly.",
+      "albanian": "Përshëndetje, shpresoj që sot të bën mirë.",
+      "transliteration": "Pershendetje, shpresoj qe sot te ben mire.",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T09:48:31.692363"
+    },
+    {
+      "english": "Good to see you, how are you?",
+      "albanian": "Mirë që të shoh, si je?",
+      "transliteration": "Mire qe te shoh, si je?",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T09:48:31.692365"
     }
   ],
-  "last_updated": "2026-12-22T02:58:25.812592"
+  "last_updated": "2026-12-22T09:48:31.692367"
 }
