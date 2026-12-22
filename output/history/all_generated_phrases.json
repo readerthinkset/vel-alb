@@ -28167,7 +28167,28 @@
       "transliteration": "Mire qe te shoh, si je?",
       "category": "Greetings",
       "generated_at": "2026-12-22T09:48:31.692365"
+    },
+    {
+      "english": "Morning rain leaves everything fresh.",
+      "albanian": "Shiu i mëngjesit i lë gjithçka të freskët.",
+      "transliteration": "Shiui mengjesit i lë gjithçka të freskët.",
+      "category": "Nature",
+      "generated_at": "2026-12-22T17:27:37.658443"
+    },
+    {
+      "english": "The valley smells like wet earth.",
+      "albanian": "Lugina mban erë tokë të lagësht.",
+      "transliteration": "Lugina mban erë tokë të lagësht.",
+      "category": "Nature",
+      "generated_at": "2026-12-22T17:27:37.658457"
+    },
+    {
+      "english": "I hear frogs, near the pond.",
+      "albanian": "Dëgjoj bretkosa, pranë pellgut.",
+      "transliteration": "Dëgjoj bretkosa, pranë pellgut.",
+      "category": "Nature",
+      "generated_at": "2026-12-22T17:27:37.658459"
     }
   ],
-  "last_updated": "2026-12-22T09:48:31.692367"
+  "last_updated": "2026-12-22T17:27:37.658461"
 }
