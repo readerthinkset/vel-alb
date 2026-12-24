@@ -28272,7 +28272,28 @@
       "transliteration": "E verdhë shafran, e ndritshme, si drita e mesditës.",
       "category": "Colors",
       "generated_at": "2026-12-24T02:06:14.146694"
+    },
+    {
+      "english": "These jeans look great on you.",
+      "albanian": "Këto xhinse të rrinë shumë bukur.",
+      "transliteration": "Këto xinse të rrijnë shumë bukur.",
+      "category": "Clothes",
+      "generated_at": "2026-12-24T10:42:25.369661"
+    },
+    {
+      "english": "That jacket is heavier than it looks.",
+      "albanian": "Ai xhaketë është më e rëndë se duket.",
+      "transliteration": "Ai xhaketë është më e rëndë se duket.",
+      "category": "Clothes",
+      "generated_at": "2026-12-24T10:42:25.369675"
+    },
+    {
+      "english": "I love the color of this shirt.",
+      "albanian": "Më pëlqen ngjyra e kësaj këmishëje.",
+      "transliteration": "Më pëlqen ngjyra e kësaj këmishëje.",
+      "category": "Clothes",
+      "generated_at": "2026-12-24T10:42:25.369677"
     }
   ],
-  "last_updated": "2026-12-24T02:06:14.146696"
+  "last_updated": "2026-12-24T10:42:25.369679"
 }
