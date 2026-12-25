@@ -28335,7 +28335,28 @@
       "transliteration": "Për-së-ri-te pas me-je, dhe merr frymë.",
       "category": "Growth",
       "generated_at": "2026-12-25T02:00:42.275862"
+    },
+    {
+      "english": "I turn off the alarm, quietly.",
+      "albanian": "E fik alarmin, në heshtje.",
+      "transliteration": "Eh fik alarmin, në heshtje.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T09:51:14.476775"
+    },
+    {
+      "english": "I sit up, then stretch my back.",
+      "albanian": "Ngrihem drejt, pastaj e shtrij shpinën.",
+      "transliteration": "Ngrihem drejt, pastaj e shtrij shpinën.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T09:51:14.476792"
+    },
+    {
+      "english": "I drink a glass of water first.",
+      "albanian": "Pi një gotë ujë, menjëherë.",
+      "transliteration": "Pi një gotë ujë, menjëherë.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-25T09:51:14.476794"
     }
   ],
-  "last_updated": "2026-12-25T02:00:42.275865"
+  "last_updated": "2026-12-25T09:51:14.476796"
 }
