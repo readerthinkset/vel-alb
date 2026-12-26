@@ -28419,7 +28419,28 @@
       "transliteration": "Shiko rinovimet e abonimeve çdo muaj.",
       "category": "Finance",
       "generated_at": "2026-12-26T09:22:43.759265"
+    },
+    {
+      "english": "How much is this, exactly?",
+      "albanian": "Sa kushton kjo, saktësisht?",
+      "transliteration": "Sa kushton kjo, saktesisht?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T16:05:30.816594"
+    },
+    {
+      "english": "What colors do you have today?",
+      "albanian": "Çfarë ngjyrash keni sot?",
+      "transliteration": "Çfarë ngjyrash keni sot?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T16:05:30.816611"
+    },
+    {
+      "english": "Does it come in a medium?",
+      "albanian": "A ka në madhësi mesatare?",
+      "transliteration": "A ka ne madhesi mesatare?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T16:05:30.816613"
     }
   ],
-  "last_updated": "2026-12-26T09:22:43.759267"
+  "last_updated": "2026-12-26T16:05:30.816615"
 }
