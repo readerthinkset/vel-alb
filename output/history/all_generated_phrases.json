@@ -28482,7 +28482,28 @@
       "transliteration": "Lëri mendimet te kaloine si re.",
       "category": "Mindfulness",
       "generated_at": "2026-12-27T09:47:39.598449"
+    },
+    {
+      "english": "Play that song, from the start.",
+      "albanian": "Luaj atë këngë, që në fillim.",
+      "transliteration": "Luaj atë këngë, që në fillim.",
+      "category": "Music",
+      "generated_at": "2026-12-27T16:51:18.104129"
+    },
+    {
+      "english": "Let me hear the intro again.",
+      "albanian": "Më dëgjo përsëri hyrjen.",
+      "transliteration": "Më dëgjo përsëri hyrjen.",
+      "category": "Music",
+      "generated_at": "2026-12-27T16:51:18.104144"
+    },
+    {
+      "english": "Whisper the tune, just for me.",
+      "albanian": "Më këndo lehtë, vetëm për mua.",
+      "transliteration": "Më këndo lehtë, vetëm për mua.",
+      "category": "Music",
+      "generated_at": "2026-12-27T16:51:18.104145"
     }
   ],
-  "last_updated": "2026-12-27T09:47:39.598453"
+  "last_updated": "2026-12-27T16:51:18.104147"
 }
