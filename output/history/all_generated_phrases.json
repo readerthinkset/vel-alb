@@ -28503,7 +28503,28 @@
       "transliteration": "Më këndo lehtë, vetëm për mua.",
       "category": "Music",
       "generated_at": "2026-12-27T16:51:18.104145"
+    },
+    {
+      "english": "Please bring our order, soon.",
+      "albanian": "Ju lutem, sillni porosinë tonë shpejt.",
+      "transliteration": "Ju lutem, sillni porosinë tonë shpejt.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-28T01:51:38.088375"
+    },
+    {
+      "english": "Can I get a fork and knife?",
+      "albanian": "Mund të më sillni pirun dhe thikë?",
+      "transliteration": "Mund të më sillni pirun dhe thikë?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-28T01:51:38.088386"
+    },
+    {
+      "english": "What’s the house specialty today?",
+      "albanian": "Cila është specialja e shtëpisë sot?",
+      "transliteration": "Cila është specialja e shtëpisë sot?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-28T01:51:38.088388"
     }
   ],
-  "last_updated": "2026-12-27T16:51:18.104147"
+  "last_updated": "2026-12-28T01:51:38.088390"
 }
