@@ -28524,7 +28524,28 @@
       "transliteration": "Cila është specialja e shtëpisë sot?",
       "category": "Restaurant",
       "generated_at": "2026-12-28T01:51:38.088388"
+    },
+    {
+      "english": "My mother makes things feel safe.",
+      "albanian": "Nëna ime i bën gjërat të ndihen të sigurta.",
+      "transliteration": "Nëna imei bën gjerat të ndihen të sigurta.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-28T10:48:16.228561"
+    },
+    {
+      "english": "My father calls, just to check in.",
+      "albanian": "Babai im telefonon, vetëm për të pyetur.",
+      "transliteration": "Babai im telefonon, vetëm për të pyetur.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-28T10:48:16.228572"
+    },
+    {
+      "english": "My brother lends a hand quickly.",
+      "albanian": "Vëllai im jep ndihmë shpejt.",
+      "transliteration": "Vëllai im jep ndihmë shpejt.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-28T10:48:16.228574"
     }
   ],
-  "last_updated": "2026-12-28T01:51:38.088390"
+  "last_updated": "2026-12-28T10:48:16.228576"
 }
