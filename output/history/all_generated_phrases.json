@@ -28608,7 +28608,28 @@
       "transliteration": "Më dërgo draftin kur të jetë gati.",
       "category": "Work",
       "generated_at": "2026-12-29T10:24:06.125799"
+    },
+    {
+      "english": "Great, you’re making real progress today.",
+      "albanian": "Shumë mirë, po përparon realisht sot.",
+      "transliteration": "Shume mire, po perparon re-al-isht sot",
+      "category": "Success",
+      "generated_at": "2026-12-29T17:52:58.784843"
+    },
+    {
+      "english": "Nice work, keep going with confidence.",
+      "albanian": "Bravo, vazhdo me besim.",
+      "transliteration": "Bravo, vazhdo me besim",
+      "category": "Success",
+      "generated_at": "2026-12-29T17:52:58.784858"
+    },
+    {
+      "english": "Perfect, that’s the right meaning.",
+      "albanian": "Shkëlqyeshëm, e ke kuptuar saktë.",
+      "transliteration": "Shkelqyeshem, e ke kuptuar sakte",
+      "category": "Success",
+      "generated_at": "2026-12-29T17:52:58.784859"
     }
   ],
-  "last_updated": "2026-12-29T10:24:06.125801"
+  "last_updated": "2026-12-29T17:52:58.784860"
 }
