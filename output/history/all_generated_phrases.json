@@ -28587,7 +28587,28 @@
       "transliteration": "Veshii tij poi bie daulle tani.",
       "category": "Body Parts",
       "generated_at": "2026-12-29T04:06:08.183935"
+    },
+    {
+      "english": "Can you check this before we ship?",
+      "albanian": "Mund ta kontrollosh para se ta dërgojmë?",
+      "transliteration": "Mund ta kontrollosh para se ta dërgojmë?",
+      "category": "Work",
+      "generated_at": "2026-12-29T10:24:06.125780"
+    },
+    {
+      "english": "Thanks, let’s stay on schedule.",
+      "albanian": "Faleminderit, të rrimë në orar.",
+      "transliteration": "Faleminderit, të rrimë në orar.",
+      "category": "Work",
+      "generated_at": "2026-12-29T10:24:06.125797"
+    },
+    {
+      "english": "Send me the draft when ready.",
+      "albanian": "Më dërgo draftin kur të jetë gati.",
+      "transliteration": "Më dërgo draftin kur të jetë gati.",
+      "category": "Work",
+      "generated_at": "2026-12-29T10:24:06.125799"
     }
   ],
-  "last_updated": "2026-12-29T04:06:08.183937"
+  "last_updated": "2026-12-29T10:24:06.125801"
 }
