@@ -28713,7 +28713,28 @@
       "transliteration": "Të uroj çaste të ngrohta në shtëpi.",
       "category": "Holidays",
       "generated_at": "2026-12-31T02:04:30.126131"
+    },
+    {
+      "english": "Let’s review what we learned yesterday.",
+      "albanian": "T’i rishikojmë çfarë mësuam dje.",
+      "transliteration": "Ti-rishikojme çfare mesuam dje.",
+      "category": "Education",
+      "generated_at": "2026-12-31T10:07:42.094484"
+    },
+    {
+      "english": "Write the word, and say it.",
+      "albanian": "Shkruaje fjalën, dhe thuaje.",
+      "transliteration": "Shkruaje fjalën, dhe thuaje.",
+      "category": "Education",
+      "generated_at": "2026-12-31T10:07:42.094502"
+    },
+    {
+      "english": "Try it again, but slower.",
+      "albanian": "Provoje prapë, por ngadalë.",
+      "transliteration": "Provoje prape, por ngadale.",
+      "category": "Education",
+      "generated_at": "2026-12-31T10:07:42.094504"
     }
   ],
-  "last_updated": "2026-12-31T02:04:30.126134"
+  "last_updated": "2026-12-31T10:07:42.094506"
 }
