@@ -28734,7 +28734,28 @@
       "transliteration": "Provoje prape, por ngadale.",
       "category": "Education",
       "generated_at": "2026-12-31T10:07:42.094504"
+    },
+    {
+      "english": "I have six dollars, right now.",
+      "albanian": "Kam gjashtë dollarë, pikërisht tani.",
+      "transliteration": "Kam gjashtë dollarë, pikërisht tani.",
+      "category": "Numbers",
+      "generated_at": "2026-12-31T17:46:34.373753"
+    },
+    {
+      "english": "Count to seven, nice and slow.",
+      "albanian": "Numëro deri në shtatë, ngadalë.",
+      "transliteration": "Numëro deri në shtatë, ngadalë.",
+      "category": "Numbers",
+      "generated_at": "2026-12-31T17:46:34.373764"
+    },
+    {
+      "english": "We need eight more minutes, please.",
+      "albanian": "Na duhen edhe tetë minuta, të lutem.",
+      "transliteration": "Na duhen edhe tetë minuta, të lutem.",
+      "category": "Numbers",
+      "generated_at": "2026-12-31T17:46:34.373766"
     }
   ],
-  "last_updated": "2026-12-31T10:07:42.094506"
+  "last_updated": "2026-12-31T17:46:34.373768"
 }
