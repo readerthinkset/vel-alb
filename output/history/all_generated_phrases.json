@@ -28776,7 +28776,28 @@
       "transliteration": "E vlerësoj fjalët e tua të mira.",
       "category": "Gratitude",
       "generated_at": "2027-01-01T02:21:05.057050"
+    },
+    {
+      "english": "Help! I think I’m having a stroke.",
+      "albanian": "Ndihmë! Mendoj se po më vjen goditja në tru.",
+      "transliteration": "Ndih-me! Men-doj se po me vjen go-di-tja në tru.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T10:38:35.681689"
+    },
+    {
+      "english": "Ambulance, please. I need urgent care.",
+      "albanian": "Ambulancë, të lutem. Kam nevojë urgjente.",
+      "transliteration": "Am-bu-lancë, të lu-tem. Kam ne-vo-jë ur-gjen-te.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T10:38:35.681702"
+    },
+    {
+      "english": "I’ve fallen, I can’t get up.",
+      "albanian": "U rrëzova, s’mund të ngrihem.",
+      "transliteration": "U rrë-zo-va, s’mund të ngri-hem.",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T10:38:35.681703"
     }
   ],
-  "last_updated": "2027-01-01T02:21:05.057052"
+  "last_updated": "2027-01-01T10:38:35.681705"
 }
