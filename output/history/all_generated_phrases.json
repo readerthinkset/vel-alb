@@ -28818,7 +28818,28 @@
       "transliteration": "Perparimi im vlen, edhe kur eshtei ngadalte.",
       "category": "Strength",
       "generated_at": "2027-01-01T17:59:34.289587"
+    },
+    {
+      "english": "Go straight, then pause at the gate.",
+      "albanian": "Ec drejt, pastaj ndalo te porta.",
+      "transliteration": "Ec dret, pastaj ndalo te porta",
+      "category": "Directions",
+      "generated_at": "2027-01-02T02:21:38.962288"
+    },
+    {
+      "english": "Walk to the station, take the stairs.",
+      "albanian": "Ec te stacioni, merre shkallët.",
+      "transliteration": "Ec te stacioni, merre shkallët",
+      "category": "Directions",
+      "generated_at": "2027-01-02T02:21:38.962301"
+    },
+    {
+      "english": "Keep to the right side, please.",
+      "albanian": "Mbaje djathtas, të lutem.",
+      "transliteration": "Mbaje djathtas, të lutem",
+      "category": "Directions",
+      "generated_at": "2027-01-02T02:21:38.962302"
     }
   ],
-  "last_updated": "2027-01-01T17:59:34.289589"
+  "last_updated": "2027-01-02T02:21:38.962304"
 }
