@@ -28839,7 +28839,28 @@
       "transliteration": "Mbaje djathtas, të lutem",
       "category": "Directions",
       "generated_at": "2027-01-02T02:21:38.962302"
+    },
+    {
+      "english": "A wolf howls, then vanishes into trees.",
+      "albanian": "Ujku ulëret, pastaj zhduket mes pemëve.",
+      "transliteration": "Ujku uleret, pastaj zhduket mes pemëve.",
+      "category": "Animals",
+      "generated_at": "2027-01-02T09:52:32.480075"
+    },
+    {
+      "english": "A dolphin jumps, splashing near the boat.",
+      "albanian": "Delfini kërcen, duke spërkatur pranë varkës.",
+      "transliteration": "Delfini kercen, duke sperkatur prane varkes.",
+      "category": "Animals",
+      "generated_at": "2027-01-02T09:52:32.480093"
+    },
+    {
+      "english": "An owl blinks, watching you from above.",
+      "albanian": "Bufi pulson, duke të vëzhguar nga lart.",
+      "transliteration": "Bubi pulson, duke te vezhguar nga lart.",
+      "category": "Animals",
+      "generated_at": "2027-01-02T09:52:32.480095"
     }
   ],
-  "last_updated": "2027-01-02T02:21:38.962304"
+  "last_updated": "2027-01-02T09:52:32.480097"
 }
